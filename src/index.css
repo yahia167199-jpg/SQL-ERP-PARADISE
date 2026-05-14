@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+@import "reactflow/dist/style.css";
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply font-sans antialiased text-gray-900 bg-[#f8fafc] transition-colors duration-300;
+}
+
+.dark body {
+  @apply bg-[#0f172a] text-gray-100;
+}
+
+/* Sharp Card Class */
+.card-sharp {
+  @apply bg-white dark:bg-slate-900 border border-gray-200 dark:border-slate-800 rounded-none shadow-none transition-all duration-200;
+}
+
+.card-sharp-hover {
+  @apply hover:border-blue-600 dark:hover:border-blue-400;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #cbd5e1;
+}
